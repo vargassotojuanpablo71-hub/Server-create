@@ -1,1 +1,275 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREATE LAUCRERS</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #10100f;
+  color: #f1e5d2;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* FONDO */
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, #382719 0%, #17130f 45%, #090909 100%);
+  z-index: -2;
+}
+
+/* ENGRANAJES */
+.gear {
+  position: fixed;
+  color: #b77a3d;
+  opacity: .12;
+  font-size: 220px;
+  animation: rotate 20s linear infinite;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.gear.one {
+  top: 5%;
+  left: -70px;
+}
+
+.gear.two {
+  bottom: 0;
+  right: -80px;
+  font-size: 300px;
+  animation-direction: reverse;
+}
+
+.gear.three {
+  top: 50%;
+  right: 15%;
+  font-size: 120px;
+  animation-duration: 12s;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* CONTENIDO */
+header {
+  text-align: center;
+  padding: 90px 20px 45px;
+}
+
+.logo {
+  font-size: clamp(35px, 8vw, 65px);
+  font-weight: 900;
+  color: #d99b55;
+  text-shadow: 0 0 25px #a75d22;
+  letter-spacing: 4px;
+}
+
+.subtitle {
+  color: #b9a58d;
+  margin-top: 15px;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.line {
+  width: 150px;
+  height: 3px;
+  background: #c08043;
+  margin: 25px auto;
+  box-shadow: 0 0 15px #d18a42;
+}
+
+/* TARJETA */
+.container {
+  width: 90%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(32, 27, 22, .92);
+  border: 1px solid #80552e;
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 0 35px #000;
+  backdrop-filter: blur(8px);
+}
+
+.card h2 {
+  color: #e4a35c;
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #c5b7a5;
+  line-height: 1.7;
+}
+
+/* BOTONES */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.btn {
+  display: block;
+  padding: 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.download {
+  background: linear-gradient(90deg, #a65e29, #d69a53);
+  color: #17100a;
+  box-shadow: 0 0 15px #a65e2955;
+}
+
+.download:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 25px #d69a53;
+}
+
+.discord {
+  border: 1px solid #a87948;
+  color: #e5bd8e;
+}
+
+.discord:hover {
+  background: #49321f;
+}
+
+/* INFORMACION */
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.info div {
+  padding: 20px 10px;
+  background: #211b16;
+  border: 1px solid #62452c;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.info strong {
+  display: block;
+  color: #d99b55;
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 45px 15px;
+  color: #75685a;
+  font-size: 12px;
+}
+
+@media(max-width: 450px) {
+  .info {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="gear one">⚙</div>
+<div class="gear two">⚙</div>
+<div class="gear three">⚙</div>
+
+<header>
+  <div class="logo">⚙ CREATE</div>
+  <div class="logo">LAUCRERS</div>
+  <div class="line"></div>
+  <div class="subtitle">
+    TECNOLOGÍA · MECÁNICA · CREATIVIDAD
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>BIENVENIDO A CREATE LAUCRERS</h2>
+
+    <p>
+      Construye máquinas increíbles, crea fábricas,
+      automatiza recursos y descubre un mundo lleno
+      de posibilidades.
+    </p>
+
+    <div class="buttons">
+
+      <!-- CAMBIA EL ENLACE POR TU DESCARGA -->
+      <a class="btn download"
+         href="PEGA_AQUI_TU_ENLACE_DEL_MODPACK">
+         ⬇ DESCARGAR MODPACK
+      </a>
+
+      <a class="btn discord"
+         href="#informacion">
+         INFORMACIÓN DEL SERVIDOR
+      </a>
+
+    </div>
+  </section>
+
+  <section class="info" id="informacion">
+
+    <div>
+      <strong>VERSIÓN</strong>
+      Minecraft 1.21.1
+    </div>
+
+    <div>
+      <strong>CARGADOR</strong>
+      NeoForge
+    </div>
+
+    <div>
+      <strong>MOD PRINCIPAL</strong>
+      Create
+    </div>
+
+    <div>
+      <strong>COMUNIDAD</strong>
+      CREATE LAUCRERS
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  ⚙ CREATE LAUCRERS ⚙
+  <br><br>
+  Un mundo de máquinas y creatividad.
+</footer>
+
+</body>
+        </html>
+
